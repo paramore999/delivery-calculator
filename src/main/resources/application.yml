@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: delivery-calculator
+
+delivery:
+  tariff:
+    base-rate-per-km-ton: 8.0        # KZT за км*тонну
+    urgent-surcharge-rate: 0.20       # +20% от базовой
+    fragile-surcharge-rate: 0.10      # +10% от базовой
+    oversized-surcharge-rate: 0.25    # +25% от базовой
+  validation:
+    min-distance-km: 1
+    max-distance-km: 5000
+    min-weight-ton: 0.1
+    max-weight-ton: 120.0
+  currency: KZT
